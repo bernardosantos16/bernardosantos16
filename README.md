@@ -26,7 +26,8 @@ Here are some ideas to get you started:
 <a href="https://www.linkedin.com/in/bernardo-da-s-dos-santos-43443b243" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
 </div>
 <img src="https://github.com/bernardosantos16/bernardosantos16/assets/137845435/bbd3f294-30dc-4fa8-80fb-a243bd216659" height="150" disabled> 
-<!-- ![Snake animation](https://github.com/bernardosantos16/bernardosantos16/blob/output/github-contribution-grid-snake.svg) -->
+
+![snake animation](https://github.com/bernardosantos16/bernardosantos16/blob/output/github-contribution-grid-snake2.svg)
 
 
 
