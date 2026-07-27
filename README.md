@@ -27,7 +27,6 @@ Here are some ideas to get you started:
 </div>
 <img src="https://github.com/bernardosantos16/bernardosantos16/assets/137845435/bbd3f294-30dc-4fa8-80fb-a243bd216659" height="150" disabled> 
 
-![snake animation](https://github.com/bernardosantos16/bernardosantos16/blob/output/github-contribution-grid-snake2.svg)
 
 
 
