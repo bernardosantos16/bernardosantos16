@@ -26,6 +26,6 @@ Here are some ideas to get you started:
 <a href="https://www.linkedin.com/in/bernardo-da-s-dos-santos-43443b243" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
 </div>
 
-<img width="300" height="300" alt="totodile-pokemon" src="https://github.com/user-attachments/assets/68272b22-168a-4616-b72d-b6d02122659f" />
+<img width="300" height="300" alt="totodile-pokemon" src="https://github.com/user-attachments/assets/68272b22-168a-4616-b72d-b6d02122659f" width="100"/>
 
 
